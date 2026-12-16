@@ -1,0 +1,6 @@
+{
+  "name": "NIVRA",
+  "description": "Modern weekly savings, goal tracking and financial assistance platform. Save Weekly. Build Tomorrow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
